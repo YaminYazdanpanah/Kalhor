@@ -28,7 +28,7 @@ object Version {
     const val NAVIGATION_COMPOSE = "2.4.1"
 
     // Retrofit
-    const val RETROFIT = "2.9.0"
+    const val RETROFIT = "2.11.0"
     const val LOGGING_INTERCEPTOR = "5.0.0-alpha.3"
 
     // Timber
